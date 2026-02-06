@@ -1,0 +1,54 @@
+.gst-converter-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background-color: #ffffff;
+    max-width: 100%;
+}
+
+.gst-converter-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.gst-converter-field {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.gst-label {
+    font-weight: 600;
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: #323130;
+}
+
+.gst-amount-display {
+    font-size: 14px;
+    color: #323130;
+    padding: 6px;
+    background-color: #f3f2f1;
+    border-radius: 2px;
+    min-height: 20px;
+}
+
+.gst-total {
+    margin-top: 8px;
+    border-top: 2px solid #e0e0e0;
+    padding-top: 8px;
+    font-weight: bold;
+}
+
+.gst-breakdown {
+    background-color: #f3f9ff;
+    border-radius: 4px;
+    padding: 8px;
+    margin-top: 5px;
+}
